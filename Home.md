@@ -6,4 +6,10 @@
 2. Open Android Studio
 3. If you are not in an existing project click import project, otherwise click file, import project. Then select the extracted project folder (Make sure the folder is the correct one, it should have teamcode in it) and click ok.
 4. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
-5. I
+5. SKIP A FEW STEPS
+## Install The NDK (For OpenCV)
+1. Click file, settings, appearance and behavior, system settings, android sdk
+2. Click sdk tools (top bar on the right)
+3. Check the box next to NDK and click apply
+4. Wait for the NDK to install
+5. Celebrate :)
