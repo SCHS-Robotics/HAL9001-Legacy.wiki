@@ -13,3 +13,24 @@
 3. Check the box next to NDK and click apply
 4. Wait for the NDK to install
 5. Celebrate :)
+# How to Install Floobits (Optional)
+1. Click file, settings, plugins
+2. Click marketplace (top of the screen)
+3. Search for floobits
+4. Click install, then click apply.
+5. Restart Android Studio.
+# How to Integrate With Floobits (Optional)
+## Creating the Repository
+1. Setup the repository (see steps above)
+2. In Android Studio, go to project view, then delete the .floo file (To enter project view click the icon on the top left that says Android and change it to project)
+3. Click tools, floobits, share project publicly.
+4. Enter a name for the floobits project and sign into your account if you are not already signed in.
+5. Click upload entire project.
+6. Go to [floobits](https://floobits.com) and set permissions for your new project.
+## Joining the floobits project.
+1. Install floobits.
+2. Make sure you are logged into your floobits account.
+3. Download your team's version of the repository (with their version of the .floo file)
+4. Click tools, floobits, clear cache.
+5. Click tools, floobits, join project's workspace
+6. Click OVERWRITE LOCAL. If you click overwrite remote YOU WILL MURDER EVERY SINGLE ONE OF YOUR PROGRAMMERS. SERIOUSLY, DO NOT CLICK OVERWRITE REMOTE UNLESS YOU REALLY UNDERSTAND WHAT YOU ARE DOING.
