@@ -1,12 +1,31 @@
 # How to download
 ## Install Android Studio (Click Image)
 [![](https://www.androidpolice.com/wp-content/themes/ap2/ap_resize/ap_resize.php?src=https%3A%2F%2Fwww.androidpolice.com%2Fwp-content%2Fuploads%2F2017%2F05%2Fnexus2cee_Android-Studio-3.0-hero_thumb.png&w=728)](https://developer.android.com/studio)
-## [Clone The H.A.L. Repository](https://github.com/SCHS-Robotics/HAL9001) (WIP)
-1. Click the fork button to fork the 
+## [Clone The H.A.L. Repository](https://github.com/SCHS-Robotics/HAL9001)
+### For Non-SCHS Teams with an organization
+1. Click the fork button (located on the code tab of this repository) to fork the repository into your organization
+2. Make a branch off the forked repository in Github
+3. Open Android Studio
+4. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
+5. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
+6. Go to vcs, git, branch click on your branch name, checkout as, then press ok
+7. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch.
+### For Non-SCHS Teams without an organization
+1. Click the fork button (located on the code tab of this repository) to fork the repository into your account
 2. Open Android Studio
-3. If you are not in an existing project click import project, otherwise click file, import project. Then select the extracted project folder (Make sure the folder is the correct one, it should have teamcode in it) and click ok.
+3. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
 4. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
-5. SKIP A FEW STEPS
+5. Celebrate, checkmark = commit to your forked repository, vcs, git, push = pushes to your forked repository.
+### For SCHS Teams
+2. Make a branch off this repository in Github
+3. Open Android Studio
+4. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
+5. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
+6. Go to vcs, git, branch click on your branch name, checkout as, then press ok
+7. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch.
+### For people who want to do it without github
+1. Clone the repository the same way as you would clone the FTC App.
+2. Open the cloned repository the same way as you would the FTC App.
 ## Install The NDK (For OpenCV)
 1. Click file, settings, appearance and behavior, system settings, android sdk
 2. Click sdk tools (top bar on the right)
