@@ -47,7 +47,7 @@
 5. Click upload entire project.
 6. Go to [floobits](https://floobits.com) and set permissions for your new project.
 ## Joining the floobits project.
-1. Install floobits (go to file, settings (or on a Mac: Android Studio, preferences), then click plugins. Click the tab at the top that says marketplace and type in "floobits". Click install and restart android studio)
+1. Install floobits (See install floobits section)
 2. Make sure you are logged into your floobits account.
 3. Download your team's version of the repository (with their version of the .floo file)
 4. Click tools, floobits, clear cache.
