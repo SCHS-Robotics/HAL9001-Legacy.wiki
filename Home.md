@@ -9,20 +9,20 @@
 4. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
 5. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
 6. Go to vcs, git, branch click on your branch name, checkout as, then press ok
-7. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch.
+7. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch, blue arrow updates your local copy.
 ### For Non-SCHS Teams without an organization
 1. Click the fork button (located on the code tab of this repository) to fork the repository into your account
 2. Open Android Studio
 3. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
 4. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
-5. Celebrate, checkmark = commit to your forked repository, vcs, git, push = pushes to your forked repository.
+5. Celebrate, checkmark = commit to your forked repository, vcs, git, push pushes to your forked repository blue arrow updates your local copy.
 ### For SCHS Teams
-2. Make a branch off this repository in Github
-3. Open Android Studio
-4. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
-5. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
-6. Go to vcs, git, branch click on your branch name, checkout as, then press ok
-7. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch.
+1. Make a branch off this repository in Github
+2. Open Android Studio
+3. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
+4. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
+5. Go to vcs, git, branch click on your branch name, checkout as, then press ok
+6. Celebrate, checkmark = commit to your branch, vcs, git, push pushes to your branch, blue arrow updates your local copy.
 ### For people who want to do it without github
 1. Clone the repository the same way as you would clone the FTC App.
 2. Open the cloned repository the same way as you would the FTC App.
