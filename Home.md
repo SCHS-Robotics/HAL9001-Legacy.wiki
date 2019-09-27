@@ -15,7 +15,7 @@
 2. Open Android Studio
 3. If you have a program open, go to vcs, checkout from version control, git, and paste the link to your forked repository. If you don't have a program open, just go straight to checkout from version control.
 4. Wait for gradle to finish indexing. If there are any errors that say you need to install things like build tools, just click download and let android studio fix the problem.
-5. Celebrate, checkmark = commit to your forked repository, vcs, git, push pushes to your forked repository blue arrow updates your local copy.
+5. Celebrate, checkmark = commit to your forked repository, vcs, git, push pushes to your forked repository, blue arrow updates your local copy.
 ### For SCHS Teams
 1. Make a branch off this repository in Github
 2. Open Android Studio
