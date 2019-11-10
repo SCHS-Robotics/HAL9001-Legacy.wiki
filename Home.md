@@ -1,3 +1,6 @@
+# NOTE: This is the legacy HAL9001 repository, and is no longer being updated.
+
+
 # How to download
 ## Install Android Studio (Click Image)
 [![](https://www.androidpolice.com/wp-content/themes/ap2/ap_resize/ap_resize.php?src=https%3A%2F%2Fwww.androidpolice.com%2Fwp-content%2Fuploads%2F2017%2F05%2Fnexus2cee_Android-Studio-3.0-hero_thumb.png&w=728)](https://developer.android.com/studio)
